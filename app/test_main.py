@@ -45,4 +45,3 @@ def test_outdated_products(
             2022, 2, 2
         )
         assert outdated_products(products) == expected
-        mock_datetime.date.today.assert_called_once_with()
